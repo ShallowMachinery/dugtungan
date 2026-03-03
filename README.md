@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Dugtungan version 2
 
-## Getting Started
+Dugtungan is a real-time, turn-based Filipino word game built with Next.js and Convex. Players are given a syllable and must submit valid Tagalog words that contain it. The game validates words against a curated dictionary and tracks match history, attempts, and player statistics.
 
-First, run the development server:
+This project is a redesigned and restructured version of an earlier implementation, focusing on cleaner architecture, improved data modeling, and real-time multiplayer readiness.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### Tech Stack
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Frontend: Next.js (App Router), React
+Backend / Database: Convex
+Language: TypeScript
+Dictionary: Curated Tagalog word list (~11k words [currently saved in local deployment], will be adding more soon via earlier implementation's API)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Planned Improvements
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Authentication integration
+Persistent user accounts
+Ranked mode
+XP and achievement system
+Lives system for invalid attempts
+Room joining via code
+Match history dashboard
+Performance optimizations for large datasets
 
-## Learn More
+### Credits and Sources
 
-To learn more about Next.js, take a look at the following resources:
+- Dictionaries:
+KWF Diksiyonaryo (kwfdiksiyonaryo.ph)
+Diksiyonaryo.ph
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Data Sources:
+Tagalog Word List: PinoyDictionary.com (compiled by Austin Zuniga) and Wiktionary, continuously verified using KWF Diksiyonaryo and Diksiyonaryo.ph
